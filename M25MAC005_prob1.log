@@ -1,0 +1,194 @@
+First Run:----Numeric Date----
+
+Reggy++: Hello! Let's get to know you.
+Reggy++: Please enter your full name:
+You: Rohan Karna 
+Reggy++: Nice to meet you, Rohan.
+Reggy++: I detected your surname as Karna.
+Reggy++: Enter your date of birth:
+You: 25-02-2002
+Reggy++: You are 23 years old.
+Reggy++: How are you feeling today?
+You:  happy
+Reggy++: That's great to hear!
+Reggy++: Enjoy the moment and keep the good mood going.
+Reggy++: It was nice talking to you, Rohan Karna. Goodbye!
+
+---------------------------------------------------------------------------------------------------
+
+Second Run:----Text month----
+
+Reggy++: Hello! Let's get to know you.
+Reggy++: Please enter your full name:
+You: Anjali Verma
+Reggy++: Nice to meet you, Anjali.
+Reggy++: I detected your surname as Verma.
+Reggy++: Enter your date of birth:
+You:  5 August 2001
+Reggy++: You are 24 years old.
+Reggy++: How are you feeling today?
+You: goood
+Reggy++: That's great to hear!
+Reggy++: Enjoy the moment and keep the good mood going.
+Reggy++: It was nice talking to you, Anjali Verma. Goodbye!
+
+---------------------------------------------------------------------------------------------------
+
+Third Run:----Month first format----
+
+Reggy++: Hello! Let's get to know you.
+Reggy++: Please enter your full name:
+You: Rohan Gupta
+Reggy++: Nice to meet you, Rohan.
+Reggy++: I detected your surname as Gupta.
+Reggy++: Enter your date of birth:
+You:  December 3, 2000
+Reggy++: You are 25 years old.
+Reggy++: How are you feeling today?
+You: fine
+Reggy++: That's great to hear!
+Reggy++: Enjoy the moment and keep the good mood going.
+Reggy++: It was nice talking to you, Rohan Gupta. Goodbye!
+
+
+---------------------------------------------------------------------------------------------------
+
+Fourth Run:----Negative mood with follow-up----
+
+Reggy++: Hello! Let's get to know you.
+Reggy++: Please enter your full name:
+You: Neha Sharma
+Reggy++: Nice to meet you, Neha.
+Reggy++: I detected your surname as Sharma.
+Reggy++: Enter your date of birth:
+You: 15-08-2000
+Reggy++: You are 25 years old.
+Reggy++: How are you feeling today?
+You: saddd
+Reggy++: I'm sorry to hear that.
+Reggy++: Is everything okay? You can share if you want.
+You: exam stress
+Reggy++: Thank you for sharing.
+Reggy++: Give yourself time and kindness. Better days are coming.
+Reggy++: It was nice talking to you, Neha Sharma. Goodbye!
+
+---------------------------------------------------------------------------------------------------
+
+Fifth Run:----mm-dd format----
+
+Reggy++: Hello! Let's get to know you.
+Reggy++: Please enter your full name:
+You: yogesh thakur
+Reggy++: Nice to meet you, Yogesh.
+Reggy++: I detected your surname as Thakur.
+Reggy++: Enter your date of birth:
+You: 12-25-2000
+Reggy++: You are 25 years old.
+Reggy++: How are you feeling today?
+You: ok
+Reggy++: That's great to hear!
+Reggy++: Enjoy the moment and keep the good mood going.
+Reggy++: It was nice talking to you, Yogesh Thakur. Goodbye!
+
+---------------------------------------------------------------------------------------------------
+
+Sixth Run:----Short month----
+
+Reggy++: Hello! Let's get to know you.
+Reggy++: Please enter your full name:
+You: Sunita Jain
+Reggy++: Nice to meet you, Sunita.
+Reggy++: I detected your surname as Jain.
+Reggy++: Enter your date of birth:
+You: 20 feb 1998
+Reggy++: You are 27 years old.
+Reggy++: How are you feeling today?
+You:  awesome
+Reggy++: That's great to hear!
+Reggy++: Enjoy the moment and keep the good mood going.
+Reggy++: It was nice talking to you, Sunita Jain. Goodbye!
+
+---------------------------------------------------------------------------------------------------
+
+Seventh Run:----Invalid date (Required failure case)----
+
+Reggy++: Hello! Let's get to know you.
+Reggy++: Please enter your full name:
+You: Mohit Arora
+Reggy++: Nice to meet you, Mohit.
+Reggy++: I detected your surname as Arora.
+Reggy++: Enter your date of birth:        
+You: 32-01-2000
+Reggy++: I couldn't understand the format. Try like 12-05-2002 or 5 May 2002.
+Reggy++: Enter your date of birth:
+You: 15-01-2000
+Reggy++: You are 26 years old.
+Reggy++: How are you feeling today?
+You: tireddd
+Reggy++: I'm sorry to hear that.
+Reggy++: Is everything okay? You can share if you want.
+You: yeah heavy work
+Reggy++: Thank you for sharing.
+Reggy++: Give yourself time and kindness. Better days are coming.
+Reggy++: It was nice talking to you, Mohit Arora. Goodbye!
+
+---------------------------------------------------------------------------------------------------
+
+Eighth Run:----Single name first (surname failure)----
+
+Reggy++: Hello! Let's get to know you.
+Reggy++: Please enter your full name:
+You: Madonna
+Reggy++: Please enter both first name and surname.
+Reggy++: Please enter your full name:
+You:  Madonna kumar Smith
+Reggy++: Nice to meet you, Madonna.
+Reggy++: I detected your surname as Smith.
+Reggy++: Enter your date of birth:
+You: 5 May 2002
+Reggy++: You are 23 years old.
+Reggy++: How are you feeling today?
+You: joyful
+Reggy++: Thanks for sharing your mood.
+Reggy++: It was nice talking to you, Madonna Smith. Goodbye!
+
+---------------------------------------------------------------------------------------------------
+
+Ninth Run:----Mood Typos Case (Required)----
+
+Reggy++: Hello! Let's get to know you.
+Reggy++: Please enter your full name:
+You: Arjun Kapoor
+Reggy++: Nice to meet you, Arjun.
+Reggy++: I detected your surname as Kapoor.
+Reggy++: Enter your date of birth:
+You: 10-10-2001
+Reggy++: You are 24 years old.
+Reggy++: How are you feeling today?
+You: happppy
+Reggy++: That's great to hear!
+Reggy++: Enjoy the moment and keep the good mood going.
+Reggy++: It was nice talking to you, Arjun Kapoor. Goodbye!
+
+---------------------------------------------------------------------------------------------------
+
+Tenth Run:----Negative Mood Typo----
+
+Reggy++: Hello! Let's get to know you.
+Reggy++: Please enter your full name:
+You: Meera Singh
+Reggy++: Nice to meet you, Meera.
+Reggy++: I detected your surname as Singh.
+Reggy++: Enter your date of birth:
+You: 5 May 2000
+Reggy++: You are 25 years old.
+Reggy++: How are you feeling today?
+You: uppset
+Reggy++: I'm sorry to hear that.
+Reggy++: Is everything okay? You can share if you want.
+You: workload
+Reggy++: Thank you for sharing.
+Reggy++: Give yourself time and kindness. Better days are coming.
+Reggy++: It was nice talking to you, Meera Singh. Goodbye!
+
+---------------------------------------------------------------------------------------------------
